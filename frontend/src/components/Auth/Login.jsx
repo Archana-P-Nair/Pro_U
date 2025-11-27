@@ -31,7 +31,7 @@ function Login() {
         {/* Logo/Brand */}
         <div className="text-center mb-8">
           <h1 className="text-4xl font-bold text-bronze-600 mb-2">
-            ✨ DocuGen AI
+            ✨ ScriptSense
           </h1>
           <p className="text-bronze-500">AI-Powered Document Creation</p>
         </div>
@@ -39,7 +39,7 @@ function Login() {
         {/* Login Card */}
         <div className="bg-white rounded-2xl shadow-xl p-8 border-2 border-bronze-200">
           <h2 className="text-2xl font-bold text-bronze-600 mb-2">Welcome Back</h2>
-          <p className="text-gray-600 mb-6">Sign in to continue creating</p>
+          <p className="text-gray-600 mb-6">Sign in to continue creating magic</p>
           
           {error && (
             <div className="mb-6 p-4 text-sm text-red-700 bg-red-50 border border-red-200 rounded-lg">
@@ -89,7 +89,7 @@ function Login() {
             <p className="text-sm text-gray-600">
               Don't have an account?{' '}
               <Link to="/register" className="font-semibold text-mustard-500 hover:text-mustard-600">
-                Create one now
+                Create one right now
               </Link>
             </p>
           </div>
@@ -97,7 +97,7 @@ function Login() {
 
         {/* Footer */}
         <div className="mt-8 text-center text-sm text-gray-500">
-          <p>Powered by AI • Secure • Fast</p>
+          &copy; {new Date().getFullYear()} Your Ideas, Perfectly Expressed.
         </div>
       </div>
     </div>

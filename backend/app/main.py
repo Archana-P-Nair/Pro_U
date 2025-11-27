@@ -12,18 +12,23 @@ Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="AI Document Platform API")
 
-# Updated CORS - Allow both local and production
+# Enhanced CORS configuration
 origins = [
     "http://localhost:3000",
     "http://localhost:5173",
+    "http://127.0.0.1:3000", 
+    "http://127.0.0.1:5173",
     os.getenv("FRONTEND_URL", ""),
 ]
+
+# Remove empty strings from origins
+origins = [origin for origin in origins if origin]
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
     allow_credentials=True,
-    allow_methods=["*"],
+    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"],
     allow_headers=["*"],
 )
 
